@@ -12,3 +12,4 @@ description: Audita firmware e possíveis malwares em Android TV e Google TV com
 5. Entregue achados com evidências, alterações, testes e lacunas. Home sem anúncios, atualização de app e remoção de um pacote não comprovam integridade do firmware. Confirme estado do ADB e oriente revogar autorizações quando terminar.
 6. Ao criar ou atualizar a Home personalizada, siga os testes da seção 2: navegação, edição do dock, brilho por ícone nos favoritos e atualização automática do menu ao instalar, desativar ou desinstalar apps.
 7. Após mudanças, teste a abertura de cada app preservado conforme a seção 3. Se houver autorização para reiniciar, repita os testes e execute a verificação pós-boot da seção 2. Registre os testes que não puder executar.
+8. Para manter apps opcionais disponíveis sob demanda, avalie a restrição reversível de atividade em segundo plano da seção 2. Aplique só aos pacotes autorizados, após confirmar que não sustentam funções do aparelho ou do cliente.
